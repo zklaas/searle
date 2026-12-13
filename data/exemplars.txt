@@ -1,0 +1,311 @@
+# Searle exemplars: worked examples in the rulebook.
+# [form|label] marks a symbol whose use is known.  Unmarked words take the
+# lexicon's label unless they are ambiguous (rulebook.AMBIGUOUS).
+# Contextual embeddings of these marked symbols are the reference points that
+# a new symbol's neighbourhood is measured against.
+
+# ---- modal.yesno 吗
+你是学生[吗|modal.yesno]？
+你喜欢喝咖啡[吗|modal.yesno]？
+他明天会来[吗|modal.yesno]？
+这本书好看[吗|modal.yesno]？
+你们认识他[吗|modal.yesno]？
+你吃饭了[吗|modal.yesno]？
+你會說中文[嗎|modal.yesno]？
+# ---- modal.followup 呢
+我很好，你[呢|modal.followup]？
+我的手机[呢|modal.followup]？
+他去北京，那你[呢|modal.followup]？
+你在想什么[呢|modal.followup]？
+这是为什么[呢|modal.followup]？
+我们怎么办[呢|modal.followup]？
+# ---- modal.ongoing 呢
+他还在睡觉[呢|modal.ongoing]。
+外面正下[着|aspect.durative]雨[呢|modal.ongoing]。
+我在看书[呢|modal.ongoing]，别打扰我。
+时间还早[呢|modal.ongoing]。
+饭还没做好[呢|modal.ongoing]。
+# ---- modal.suggestion 吧
+我们走[吧|modal.suggestion]。
+你先休息一下[吧|modal.suggestion]。
+我们一起去看电影[吧|modal.suggestion]！
+快点儿吃[吧|modal.suggestion]。
+明天再说[吧|modal.suggestion]。
+# ---- modal.surmise 吧
+你是新来的老师[吧|modal.surmise]？
+他已经回家了[吧|modal.surmise]？
+这个问题不难[吧|modal.surmise]？
+你累了[吧|modal.surmise]？
+明天不会下雨[吧|modal.surmise]？
+# ---- modal.exclaim 啊 呀
+今天的天气真好[啊|modal.exclaim]！
+你来得真早[啊|modal.exclaim]！
+这里的风景多美[啊|modal.exclaim]！
+快来[呀|modal.exclaim]！
+你是谁[呀|modal.exclaim]？
+# ---- modal.exclaim_change 啦
+我们到[啦|modal.exclaim_change]！
+下课[啦|modal.exclaim_change]！
+他终于回来[啦|modal.exclaim_change]！
+太好[啦|modal.exclaim_change]！
+# ---- modal.obvious 嘛
+他是孩子[嘛|modal.obvious]，别生气。
+有问题就问[嘛|modal.obvious]。
+我早就告诉你了[嘛|modal.obvious]。
+这样做不对[嘛|modal.obvious]。
+# ---- modal.change sentence-final 了
+下雨[了|modal.change]。
+天黑[了|modal.change]。
+我饿[了|modal.change]。
+他现在是大学生[了|modal.change]。
+我不想去[了|modal.change]。
+这个菜太辣[了|modal.change]。
+春天来[了|modal.change]。
+天氣冷[了|modal.change]。
+# ---- modal.shide 是…的
+我是昨天到[的|modal.shide]。
+他是坐飞机来[的|modal.shide]。
+我们是在北京认识[的|modal.shide]。
+他是一个人去[的|modal.shide]。
+你是怎么来[的|modal.shide]？
+# ---- modal.merely
+我只是开玩笑[罢了|modal.merely]。
+这不过是一个梦[而已|modal.merely]。
+他只是一个孩子[而已|modal.merely]。
+我只是问问[罢了|modal.merely]。
+
+# ---- aspect.perfective verb-了
+我吃[了|aspect.perfective]三个苹果。
+他买[了|aspect.perfective]一本书。
+昨天我看[了|aspect.perfective]一个电影。
+她写[了|aspect.perfective]一封信。
+我们参观[了|aspect.perfective]很多地方。
+下[了|aspect.perfective]课以后，我们去吃饭。
+我已经做[了|aspect.perfective]作业。
+他喝[了|aspect.perfective]两杯咖啡。
+我買[了|aspect.perfective]一件衣服。
+# ---- aspect.durative 着
+他穿[着|aspect.durative]一件红衣服。
+门开[着|aspect.durative]。
+她笑[着|aspect.durative]说：“你好！”
+墙上挂[着|aspect.durative]一张地图。
+他躺[着|aspect.durative]看书。
+我们走[着|aspect.durative]去学校。
+桌子上放[着|aspect.durative]很多书。
+# ---- aspect.experiential 过
+我去[过|aspect.experiential]中国。
+你吃[过|aspect.experiential]北京烤鸭吗？
+他从来没见[过|aspect.experiential]雪。
+我学[过|aspect.experiential]两年中文。
+她以前当[过|aspect.experiential]老师。
+我们听[过|aspect.experiential]这个故事。
+我去[過|aspect.experiential]台灣。
+# ---- aspect.progressive 正在 / 在
+他[正在|aspect.progressive]吃饭。
+我们[正在|aspect.progressive]开会。
+妈妈[在|aspect.progressive]做饭。
+孩子们[在|aspect.progressive]外面玩。
+她[在|aspect.progressive]打电话。
+你[在|aspect.progressive]看什么？
+# ---- aspect.inchoative 起来
+他突然笑[起来|aspect.inchoative]了。
+天气热[起来|aspect.inchoative]了。
+孩子哭[起来|aspect.inchoative]了。
+大家都唱[起来|aspect.inchoative]了。
+# ---- aspect.continuative 下去
+请你说[下去|aspect.continuative]。
+我们要坚持[下去|aspect.continuative]。
+你继续写[下去|aspect.continuative]吧。
+他想一直住[下去|aspect.continuative]。
+
+# ---- structural.attributive 的
+这是我[的|structural.attributive]书。
+他是我[的|structural.attributive]朋友。
+红色[的|structural.attributive]花很漂亮。
+我昨天买[的|structural.attributive]衣服很贵。
+在图书馆工作[的|structural.attributive]人都很安静。
+中国[的|structural.attributive]历史很长。
+我喜欢吃妈妈做[的|structural.attributive]菜。
+這是我昨天買[的|structural.attributive]書。
+# ---- structural.nominal 的
+这本书是我[的|structural.nominal]。
+红[的|structural.nominal]比较好看。
+卖菜[的|structural.nominal]来了。
+这些衣服都是新[的|structural.nominal]。
+你要大[的|structural.nominal]还是小[的|structural.nominal]？
+# ---- structural.adverbial 地
+她高兴[地|structural.adverbial]笑了。
+他慢慢[地|structural.adverbial]走过来。
+孩子们认真[地|structural.adverbial]听老师讲课。
+我们要努力[地|structural.adverbial]学习。
+他大声[地|structural.adverbial]说：“不！”
+# ---- structural.complement 得
+他跑[得|structural.complement]很快。
+你说[得|structural.complement]很[对|adjective]。
+她唱歌唱[得|structural.complement]非常好听。
+我今天起[得|structural.complement]很早。
+他累[得|structural.complement]不想说话。
+这个字你写[得|structural.complement]真漂亮。
+# ---- structural.literary 之
+三分[之|structural.literary]一的学生是女生。
+人[之|structural.literary]初，性本善。
+他是中国最有名[之|structural.literary]作家。
+# ---- structural.suo 所
+这是我[所|structural.suo]知道的一切。
+他[所|structural.suo]说的话都是真的。
+我们[所|structural.suo]做的事情很重要。
+你[所|structural.suo]需要的东西都在这里。
+# ---- structural.ba 把
+他[把|structural.ba]书放在桌子上。
+请你[把|structural.ba]门关上。
+我[把|structural.ba]作业做完了。
+妈妈[把|structural.ba]衣服洗干净了。
+别[把|structural.ba]钱丢了。
+# ---- structural.bei 被
+我的自行车[被|structural.bei]偷了。
+他[被|structural.bei]老师批评了。
+那本书[被|structural.bei]他借走了。
+蛋糕[被|structural.bei]孩子们吃完了。
+窗户[被|structural.bei]风吹开了。
+# ---- structural.plural 们
+老师[们|structural.plural]都来了。
+朋友[们|structural.plural]，你们好！
+同学[们|structural.plural]在教室里。
+# ---- structural.likeness 似的
+他像孩子[似的|structural.likeness]哭了。
+她高兴得像小鸟[似的|structural.likeness]。
+雪下得像棉花[似的|structural.likeness]。
+# ---- structural.even 连
+[连|structural.even]孩子都知道这件事。
+他[连|structural.even]一个字也没写。
+我忙得[连|structural.even]饭都没吃。
+
+# ---- prepositions
+我[在|preposition.location]北京工作。
+他[在|preposition.location]图书馆看书。
+我们[在|preposition.location]家吃饭。
+孩子们[在|preposition.location]公园里玩。
+她住[在|preposition.location]上海。
+我[从|preposition.source]北京来。
+他[从|preposition.source]早上工作到晚上。
+[从|preposition.source]这里到机场很远。
+他[对|preposition.towards]我很好。
+吸烟[对|preposition.towards]身体不好。
+老师[对|preposition.towards]学生说话。
+我[给|preposition.recipient]你打电话。
+他[给|preposition.recipient]妈妈写信。
+我[跟|preposition.comitative]朋友去看电影。
+她[和|preposition.comitative]妈妈一起去商店。
+我想[跟|preposition.comitative]你说一件事。
+他[比|preposition.comparison]我高。
+今天[比|preposition.comparison]昨天冷。
+这本书[比|preposition.comparison]那本书有意思。
+我哥哥[比|preposition.comparison]我大三岁。
+[往|preposition.direction]前走。
+他[向|preposition.direction]我走过来。
+窗户[朝|preposition.direction]南开。
+我家[离|preposition.distance]学校很近。
+[离|preposition.distance]考试还有三天。
+[为了|preposition.purpose]学中文，他去了中国。
+我[为|preposition.purpose]你高兴。
+这是一本[关于|preposition.about]历史的书。
+[关于|preposition.about]这个问题，我们明天再讨论。
+
+# ---- negators
+我[不|negator.bu]喝酒。
+他明天[不|negator.bu]来。
+这个菜[不|negator.bu]好吃。
+我[不|negator.bu]知道。
+我[没|negator.mei]去[过|aspect.experiential]日本。
+他昨天[没有|negator.mei]来。
+我[没|negator.mei]吃早饭。
+[别|negator.bie]说话！
+你[别|negator.bie]担心。
+[别|negator.bie]忘了带钥匙。
+
+# ---- question words
+你叫[什么|question]名字？
+他是[谁|question]？
+你去[哪儿|question]？
+这个字[怎么|question]写？
+你[为什么|question]不来？
+你有[几|question]个孩子？
+这个[多少|question]钱？
+你觉得[怎么样|question]？
+
+# ---- measure words, locatives, time
+我有三[本|measure]书。
+她养了两[只|measure]猫。
+桌子上有一[张|measure]地图。
+这[件|measure]衣服很漂亮。
+请给我一[杯|measure]茶。
+我去过两[次|measure]上海。
+那[个|measure]人是谁？
+书在桌子[上|locative]。
+猫在床[下|locative]。
+钱在包[里|locative]。
+学校[后面|locative]有一个公园。
+他坐在我[旁边|locative]。
+他把书放在桌子[上|locative]。
+墙[上|locative]有一张画。
+我的手机在床[上|locative]。
+水在杯子[里|locative]。
+他在房间[里|locative]看书。
+鞋在门[外|locative]。
+树[下|locative]有一只狗。
+地图在书包[里|locative]。
+山[上|locative]有很多树。
+请坐在椅子[上|locative]。
+我[明天|time]去上海。
+[昨天|time]下雨了。
+他[每天|time]早上跑步。
+[现在|time]几点？
+
+# ---- conjunctions and adverbs
+[因为|conjunction]下雨，[所以|conjunction]我没去。
+[虽然|conjunction]很累，[但是|conjunction]我很高兴。
+[如果|conjunction]明天不下雨，我们就去爬山。
+你喝茶[还是|conjunction]喝咖啡？
+我想去，[可是|conjunction]没有时间。
+他先吃饭，[然后|conjunction]去上班。
+他们[都|adverb]是学生。
+我[也|adverb]想去。
+他[就|adverb]要走了。
+我八点[才|adverb]起床。
+你[再|adverb]说一遍。
+他[又|adverb]来了。
+他[还|adverb]没来。
+
+# ---- the same shapes doing other jobs (verbs, adjectives)
+我[得|verb]走了。
+他[得|verb]了第一名。
+他睡[着|verb]了。
+他不[在|verb]家。
+妈妈[在|verb]吗？
+他[给|verb]了我一本书。
+他[上|verb]车了。
+你说得很[对|adjective]。
+我[要|verb]一杯咖啡。
+我[会|verb]说中文。
+# ---- noun.title: a title straight after a name (the name is one unit)
+王[老师|noun.title]今天不来上课。
+我们去见李[先生|noun.title]吧。
+有个僧人问赵州[和尚|noun.title]。
+临济[禅师|noun.title]是唐代人。
+张[医生|noun.title]在医院工作。
+请问陈[教授|noun.title]在吗？
+虚云[大师|noun.title]活了很久。
+刘[将军|noun.title]带兵出发了。
+我认识马[经理|noun.title]。
+那位是林[太太|noun.title]。
+趙州[和尚|noun.title]答了一個字。
+# ---- noun.person: the same words with no name before them
+他是一个[老师|noun.person]。
+[和尚|noun.person]住在山上的庙里。
+我想当[医生|noun.person]。
+这位[先生|noun.person]，请坐。
+我们的[教授|noun.person]很有名。
+那个[将军|noun.person]打了很多仗。
+[大师|noun.person]也会犯错。
+山上有很多[禅师|noun.person]。
+有个[和尚|noun.person]来问路。

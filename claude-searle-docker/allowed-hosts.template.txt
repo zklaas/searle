@@ -1,0 +1,12 @@
+# Hosts a claude-searle-docker session may reach, besides the Anthropic hosts Claude
+# Code itself needs (api.anthropic.com, claude.ai, platform.claude.com), which
+# are always allowed. One exact host name per line; no wildcards. Lines starting
+# with # are ignored.
+#
+# This file is on the host only; no container ever sees it. Add a host for good
+# with:   claude-searle-docker --allow HOST --keep
+# or for the running sessions only with:   claude-searle-docker --allow HOST
+# or from the Claude window: Review > Refused so far, or Session > Allow a host.
+#
+# It starts empty. Every host here is a place data could be sent to, so add only
+# hosts you want sessions to reach, and keep the list short.

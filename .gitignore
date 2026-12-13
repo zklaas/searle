@@ -1,0 +1,8 @@
+models/
+.venv/
+__pycache__/
+build.log
+
+# Kept out of releases by Classifier (provenance)
+*.pyc
+.classifier-review/
